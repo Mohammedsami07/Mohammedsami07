@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mohammed Sami 👋
+🎓 MSc Cybersecurity Risk Management @ University of Galway  
+🔐 Aspiring Security Analyst | Ethical Hacking | GRC | SOC  
+🌍 Based in Galway, Ireland | Open to Full-Time Opportunities  
 
-<!--
-**Mohammedsami07/Mohammedsami07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tech & Tools
+Python | SQL | Linux | TryHackMe | Wireshark | Nmap | Git | AWS (basic)
 
-Here are some ideas to get you started:
+## 🏆 Certifications
+- ✅ TryHackMe — Ethical Hacking Workflow (April 2026)
+- ✅ Udemy — Modern Python 3 Bootcamp
+- ✅ Coursera — Java Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Current Projects
+- 🔭 Building: Network Anomaly Detection System
+- 🌱 Learning: SOC workflows, SIEM tools
+
+## 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue)](https://linkedin.com/in/mohammedsami-a-296607248)
